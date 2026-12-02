@@ -1,0 +1,152 @@
+[
+ {
+  "fold": 0,
+  "ranking": [
+   "GB",
+   "RF",
+   "ET",
+   "DT",
+   "ADB",
+   "LR",
+   "LDA",
+   "Ridge",
+   "SVM",
+   "QDA",
+   "KNN",
+   "NB"
+  ],
+  "top6": [
+   "GB",
+   "RF",
+   "ET",
+   "DT",
+   "ADB",
+   "LR"
+  ],
+  "top3": [
+   "GB",
+   "RF",
+   "ET"
+  ]
+ },
+ {
+  "fold": 1,
+  "ranking": [
+   "GB",
+   "RF",
+   "DT",
+   "ADB",
+   "ET",
+   "LR",
+   "SVM",
+   "Ridge",
+   "LDA",
+   "QDA",
+   "KNN",
+   "NB"
+  ],
+  "top6": [
+   "GB",
+   "RF",
+   "DT",
+   "ADB",
+   "ET",
+   "LR"
+  ],
+  "top3": [
+   "GB",
+   "RF",
+   "DT"
+  ]
+ },
+ {
+  "fold": 2,
+  "ranking": [
+   "GB",
+   "RF",
+   "DT",
+   "ET",
+   "ADB",
+   "LR",
+   "Ridge",
+   "LDA",
+   "SVM",
+   "QDA",
+   "NB",
+   "KNN"
+  ],
+  "top6": [
+   "GB",
+   "RF",
+   "DT",
+   "ET",
+   "ADB",
+   "LR"
+  ],
+  "top3": [
+   "GB",
+   "RF",
+   "DT"
+  ]
+ },
+ {
+  "fold": 3,
+  "ranking": [
+   "DT",
+   "RF",
+   "GB",
+   "ET",
+   "LR",
+   "ADB",
+   "Ridge",
+   "LDA",
+   "SVM",
+   "QDA",
+   "KNN",
+   "NB"
+  ],
+  "top6": [
+   "DT",
+   "RF",
+   "GB",
+   "ET",
+   "LR",
+   "ADB"
+  ],
+  "top3": [
+   "DT",
+   "RF",
+   "GB"
+  ]
+ },
+ {
+  "fold": 4,
+  "ranking": [
+   "ET",
+   "GB",
+   "RF",
+   "DT",
+   "ADB",
+   "LR",
+   "LDA",
+   "Ridge",
+   "SVM",
+   "QDA",
+   "KNN",
+   "NB"
+  ],
+  "top6": [
+   "ET",
+   "GB",
+   "RF",
+   "DT",
+   "ADB",
+   "LR"
+  ],
+  "top3": [
+   "ET",
+   "GB",
+   "RF"
+  ]
+ }
+]

@@ -1,0 +1,349 @@
+{
+ "identification": {
+  "real_records": 498,
+  "share": 0.23590715300805307,
+  "first_498_all_integer_survey_items": 1.0,
+  "remaining_records_with_non_integer_item": 0.9894606323620583,
+  "class_counts_real": {
+   "Normal weight": 287,
+   "Overweight I": 58,
+   "Overweight II": 58,
+   "Obesity I": 47,
+   "Underweight": 34,
+   "Obesity II": 11,
+   "Obesity III": 3
+  },
+  "test_real": 144,
+  "dev_real": 354
+ },
+ "analyses": [
+  {
+   "label": "A. Primary model (real + synthetic training), real test records, 7 classes",
+   "n": 144,
+   "metrics": {
+    "Accuracy": 0.8263888888888888,
+    "Balanced accuracy": 0.6333080763925317,
+    "Kappa": 0.7039230199851961,
+    "MCC": 0.7059852547675327,
+    "Precision (PPV)": 0.7549973835688123,
+    "Recall (sensitivity)": 0.6333080763925317,
+    "F1": 0.6698588962177506,
+    "Quadratic-weighted kappa": 0.9398476139553535,
+    "ROC-AUC": 0.9828990294171788,
+    "PR-AUC": 0.8438882045809238,
+    "Brier": 0.10540679166047734
+   },
+   "lo": {
+    "Accuracy": 0.7638888888888888,
+    "Balanced accuracy": 0.4883878891329174,
+    "Kappa": 0.5941339652250566,
+    "MCC": 0.602083959323954,
+    "Precision (PPV)": 0.5059723833715927,
+    "Recall (sensitivity)": 0.4883878891329174,
+    "F1": 0.4843680505198786,
+    "Quadratic-weighted kappa": 0.9123313371134314,
+    "ROC-AUC": 0.9723730049468442,
+    "PR-AUC": 0.7474502106361846,
+    "Brier": 0.07311747402760532
+   },
+   "hi": {
+    "Accuracy": 0.8819444444444444,
+    "Balanced accuracy": 0.7775795209919776,
+    "Kappa": 0.7923597795164138,
+    "MCC": 0.7963563411573937,
+    "Precision (PPV)": 0.8652118539723582,
+    "Recall (sensitivity)": 0.7775795209919776,
+    "F1": 0.7912871384313069,
+    "Quadratic-weighted kappa": 0.96038739522487,
+    "ROC-AUC": 0.9906399050599113,
+    "PR-AUC": 0.9405456405654868,
+    "Brier": 0.14157457653513356
+   }
+  },
+  {
+   "label": "A. Primary model, real test records, collapsed to 4 classes",
+   "n": 144,
+   "metrics": {
+    "Accuracy": 0.8680555555555556,
+    "Balanced accuracy": 0.785732742709487,
+    "Kappa": 0.7628088426527959,
+    "MCC": 0.7639568701881871,
+    "Precision (PPV)": 0.8613247863247864,
+    "Recall (sensitivity)": 0.785732742709487,
+    "F1": 0.8161616161616162,
+    "Quadratic-weighted kappa": 0.8747940691927513,
+    "ROC-AUC": 0.9830848601624356,
+    "PR-AUC": 0.9406008552413754,
+    "Brier": 0.08085618849851486
+   },
+   "lo": {
+    "Accuracy": 0.8125,
+    "Balanced accuracy": 0.6736666625789044,
+    "Kappa": 0.6584799882268338,
+    "MCC": 0.6619214077800532,
+    "Precision (PPV)": 0.7437232035024155,
+    "Recall (sensitivity)": 0.6736666625789044,
+    "F1": 0.6995603396845855,
+    "Quadratic-weighted kappa": 0.8068086400512741,
+    "ROC-AUC": 0.969635946241422,
+    "PR-AUC": 0.869147485483451,
+    "Brier": 0.05196875866747302
+   },
+   "hi": {
+    "Accuracy": 0.9166666666666666,
+    "Balanced accuracy": 0.8837577784796515,
+    "Kappa": 0.8495595597990965,
+    "MCC": 0.8536323142095126,
+    "Precision (PPV)": 0.9407639827961836,
+    "Recall (sensitivity)": 0.8837577784796515,
+    "F1": 0.8934850658334434,
+    "Quadratic-weighted kappa": 0.9234077411691799,
+    "ROC-AUC": 0.9925084347361407,
+    "PR-AUC": 0.9788540745213502,
+    "Brier": 0.11469152313705641
+   }
+  },
+  {
+   "label": "B. Without height and weight (real + synthetic training), real test records, 7 classes",
+   "n": 144,
+   "metrics": {
+    "Accuracy": 0.5347222222222222,
+    "Balanced accuracy": 0.26183433389675737,
+    "Kappa": 0.20039781203381402,
+    "MCC": 0.20108651366532454,
+    "Precision (PPV)": 0.2583526164088824,
+    "Recall (sensitivity)": 0.26183433389675737,
+    "F1": 0.2596763079248208,
+    "Quadratic-weighted kappa": 0.3648648648648649,
+    "ROC-AUC": 0.7125964136042544,
+    "PR-AUC": 0.34428874539411813,
+    "Brier": 0.3149244684852526
+   },
+   "lo": {
+    "Accuracy": 0.4470486111111111,
+    "Balanced accuracy": 0.18983862446614305,
+    "Kappa": 0.07644209029820281,
+    "MCC": 0.07724671163713459,
+    "Precision (PPV)": 0.18594843201223862,
+    "Recall (sensitivity)": 0.18983862446614305,
+    "F1": 0.1870592291186257,
+    "Quadratic-weighted kappa": 0.2038125973861829,
+    "ROC-AUC": 0.6063778738436849,
+    "PR-AUC": 0.2712453850109996,
+    "Brier": 0.2719913504936242
+   },
+   "hi": {
+    "Accuracy": 0.6111111111111112,
+    "Balanced accuracy": 0.33314312444583527,
+    "Kappa": 0.32004723507094096,
+    "MCC": 0.32547058516262706,
+    "Precision (PPV)": 0.34004963290677576,
+    "Recall (sensitivity)": 0.33314312444583527,
+    "F1": 0.3186055802043221,
+    "Quadratic-weighted kappa": 0.5140465124133803,
+    "ROC-AUC": 0.8075902489117024,
+    "PR-AUC": 0.4623511777735428,
+    "Brier": 0.36079288631957246
+   }
+  },
+  {
+   "label": "B. Without height and weight, synthetic test records, 7 classes",
+   "n": 490,
+   "metrics": {
+    "Accuracy": 0.9183673469387755,
+    "Balanced accuracy": 0.9160066669924771,
+    "Kappa": 0.9016745427364576,
+    "MCC": 0.9022267435081458,
+    "Precision (PPV)": 0.9163599451201313,
+    "Recall (sensitivity)": 0.9160066669924771,
+    "F1": 0.9147883893112381,
+    "Quadratic-weighted kappa": 0.9518378822527793,
+    "ROC-AUC": 0.9902760819746175,
+    "PR-AUC": 0.9611177961226344,
+    "Brier": 0.061546262489440035
+   },
+   "lo": {
+    "Accuracy": 0.8918367346938776,
+    "Balanced accuracy": 0.8879128863448777,
+    "Kappa": 0.8693383296834816,
+    "MCC": 0.8702592283757602,
+    "Precision (PPV)": 0.8892290402893315,
+    "Recall (sensitivity)": 0.8879128863448777,
+    "F1": 0.8852671807626024,
+    "Quadratic-weighted kappa": 0.9320628062884935,
+    "ROC-AUC": 0.9853147406117783,
+    "PR-AUC": 0.9427521695930539,
+    "Brier": 0.04595970682411129
+   },
+   "hi": {
+    "Accuracy": 0.9408163265306122,
+    "Balanced accuracy": 0.9401086539704113,
+    "Kappa": 0.9287623058378541,
+    "MCC": 0.9293983704296752,
+    "Precision (PPV)": 0.9399354531716202,
+    "Recall (sensitivity)": 0.9401086539704113,
+    "F1": 0.9389063507883829,
+    "Quadratic-weighted kappa": 0.9690411407569216,
+    "ROC-AUC": 0.9944769938067419,
+    "PR-AUC": 0.9767519869616695,
+    "Brier": 0.07835322853422423
+   }
+  },
+  {
+   "label": "C. Real-only training and testing, 4 classes, all 13 predictors",
+   "n": 144,
+   "metrics": {
+    "Accuracy": 0.9375,
+    "Balanced accuracy": 0.8673311184939092,
+    "Kappa": 0.8883047487718694,
+    "MCC": 0.8896616740626699,
+    "Precision (PPV)": 0.909250992063492,
+    "Recall (sensitivity)": 0.8673311184939092,
+    "F1": 0.884458487343845,
+    "Quadratic-weighted kappa": 0.9429477020602218,
+    "ROC-AUC": 0.9935107750581913,
+    "PR-AUC": 0.9639296842806351,
+    "Brier": 0.04483814594508939
+   },
+   "lo": {
+    "Accuracy": 0.8958333333333334,
+    "Balanced accuracy": 0.7589030606886189,
+    "Kappa": 0.8104373473891787,
+    "MCC": 0.8159900013612337,
+    "Precision (PPV)": 0.806734693877551,
+    "Recall (sensitivity)": 0.7589030606886189,
+    "F1": 0.7832990162534996,
+    "Quadratic-weighted kappa": 0.8995793370772875,
+    "ROC-AUC": 0.9862000201095604,
+    "PR-AUC": 0.9030566460851691,
+    "Brier": 0.023022483916241235
+   },
+   "hi": {
+    "Accuracy": 0.9722222222222222,
+    "Balanced accuracy": 0.9507797774733259,
+    "Kappa": 0.9486896144253618,
+    "MCC": 0.949337365402215,
+    "Precision (PPV)": 0.9776607767232768,
+    "Recall (sensitivity)": 0.9507797774733259,
+    "F1": 0.9519830020087112,
+    "Quadratic-weighted kappa": 0.9744765096405564,
+    "ROC-AUC": 0.9981919825162595,
+    "PR-AUC": 0.9933171241192625,
+    "Brier": 0.07325835756708923
+   },
+   "params": {
+    "RF": {
+     "max_features": 0.5,
+     "min_samples_leaf": 1
+    },
+    "GB": {
+     "learning_rate": 0.1,
+     "max_depth": 3
+    },
+    "ET": {
+     "max_features": 0.5,
+     "min_samples_leaf": 1
+    },
+    "SVM": {
+     "C": 10,
+     "gamma": 0.05
+    },
+    "LR": {
+     "C": 10.0
+    },
+    "DT": {
+     "max_depth": null,
+     "min_samples_leaf": 1
+    }
+   }
+  },
+  {
+   "label": "C. Real-only training and testing, 4 classes, without height and weight",
+   "n": 144,
+   "metrics": {
+    "Accuracy": 0.6180555555555556,
+    "Balanced accuracy": 0.28837209302325584,
+    "Kappa": 0.12890453145622527,
+    "MCC": 0.17790666294625124,
+    "Precision (PPV)": 0.29230769230769227,
+    "Recall (sensitivity)": 0.28837209302325584,
+    "F1": 0.2627314814814815,
+    "Quadratic-weighted kappa": 0.16190476190476188,
+    "ROC-AUC": 0.6868865936351551,
+    "PR-AUC": 0.41676912215868794,
+    "Brier": 0.2607136724023737
+   },
+   "lo": {
+    "Accuracy": 0.5347222222222222,
+    "Balanced accuracy": 0.253781512605042,
+    "Kappa": 0.023974884847790773,
+    "MCC": 0.036497584285941576,
+    "Precision (PPV)": 0.2164972643097643,
+    "Recall (sensitivity)": 0.253781512605042,
+    "F1": 0.21277773782551795,
+    "Quadratic-weighted kappa": 0.0643591494342567,
+    "ROC-AUC": 0.6049576766693228,
+    "PR-AUC": 0.3704282839159158,
+    "Brier": 0.2304441787080769
+   },
+   "hi": {
+    "Accuracy": 0.6944444444444444,
+    "Balanced accuracy": 0.3249245622936159,
+    "Kappa": 0.23821252524898445,
+    "MCC": 0.3029863986147529,
+    "Precision (PPV)": 0.3672953216374269,
+    "Recall (sensitivity)": 0.3249245622936159,
+    "F1": 0.3058313366234344,
+    "Quadratic-weighted kappa": 0.28496049467197393,
+    "ROC-AUC": 0.7614928974372881,
+    "PR-AUC": 0.5249888279524599,
+    "Brier": 0.29421691675734934
+   },
+   "params": {
+    "RF": {
+     "max_features": "sqrt",
+     "min_samples_leaf": 3
+    },
+    "GB": {
+     "learning_rate": 0.1,
+     "max_depth": 3
+    },
+    "ET": {
+     "max_features": 0.5,
+     "min_samples_leaf": 3
+    },
+    "SVM": {
+     "C": 10,
+     "gamma": 0.05
+    },
+    "LR": {
+     "C": 10.0
+    },
+    "DT": {
+     "max_depth": 3,
+     "min_samples_leaf": 5
+    }
+   }
+  }
+ ],
+ "class_counts_4": {
+  "development_real": [
+   25,
+   201,
+   81,
+   47
+  ],
+  "test_real": [
+   9,
+   86,
+   35,
+   14
+  ],
+  "classes": [
+   "Underweight",
+   "Normal weight",
+   "Overweight (I-II)",
+   "Obesity (I-III)"
+  ]
+ }
+}
